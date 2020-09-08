@@ -1,6 +1,6 @@
 ## Prequisites
 
-MWDB was tested on Debian-based systems, but should work as well on other Linux distributions.
+MWDB was tested on Debian-based Linux distributions, but should work as well on other distros.
 
 For production environments, you need to install:
 
