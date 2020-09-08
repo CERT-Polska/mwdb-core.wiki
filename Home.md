@@ -13,6 +13,6 @@ Table of contents:
     - [7. Advanced search based on Lucene queries](#8-Advanced-search-based-on-Lucene-queries)
     - [8. Automating things using REST API and mwdblib](#9-Automating-things-using-REST-API-and-mwdblib)
     - [9. Sharing MWDB instance with other collaborators](#10-Sharing-MWDB-instance-with-other-collaborators)
-    - [10. Extra features](#11-Extra-features)
+    - [Appendix A. Extra features](#11-Extra-features)
 - [Integration guide](#Integration-guide)
 - [Developer guide](#Developer-guide)
