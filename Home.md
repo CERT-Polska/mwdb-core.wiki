@@ -1,4 +1,4 @@
-Welcome to the mwdb-core documentation!
+**Welcome to the MWDB project documentation!**
 
 Table of contents:
 
