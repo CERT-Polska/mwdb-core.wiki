@@ -2,7 +2,7 @@ Welcome to the mwdb-core documentation!
 
 Table of contents:
 
-- [Setup and configuration](#Setup-and-configuration)
+- [Setup and configuration](Setup-and-configuration)
 - [User guide](#User-guide)
     - [1. Introduction to MWDB](#1-Introduction-to-MWDB)
     - [2. Storing malware samples](#2-Storing-malware-samples)
