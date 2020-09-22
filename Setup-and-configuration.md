@@ -127,6 +127,7 @@ $ mwdb-core run
 
 Your MWDB instance will be available on port 5000 (use `--port` to change that): http://127.0.0.1:5000/
 
+> **Warning:** Remember to run `mwdb-core configure` after each version upgrade to apply database migrations
 
 ## Alternative setup using Docker Compose
 
