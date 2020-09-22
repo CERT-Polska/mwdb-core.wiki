@@ -16,7 +16,7 @@ It's highly recommended to make a [virtualenv](https://docs.python.org/3/library
 
 ```
 # Create virtual environment
-~/mwdb$ python3 -m venv 
+~/mwdb$ python3 -m venv venv
 
 # Activate virtual environment
 ~/mwdb$ ./venv/bin/activate
